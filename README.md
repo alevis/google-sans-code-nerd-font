@@ -8,6 +8,8 @@ Patches the [Google Sans Code](https://fonts.google.com/specimen/Google+Sans+Cod
 
 ## Usage
 
+Unzip `Google_Sans_Code.zip` then run;
+
 ```bash
 bash patch.sh
 ```
